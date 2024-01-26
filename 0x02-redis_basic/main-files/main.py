@@ -4,6 +4,8 @@ Main file
 """
 import redis
 
+import utils.transport
+import utils.session
 Cache = __import__('exercise').Cache
 
 cache = Cache()
